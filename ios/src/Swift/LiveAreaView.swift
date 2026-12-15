@@ -52,7 +52,7 @@ struct LiveAreaView: View {
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
             }
             .background(.black)
-            .navigationTitle("Live Area")
+            .navigationTitle(game.displayTitle)
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
