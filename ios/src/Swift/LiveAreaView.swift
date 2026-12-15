@@ -143,6 +143,7 @@ private struct LiveAreaCanvas: View {
                     )
             }
             .buttonStyle(.plain)
+            .accessibilityLabel("Start \(game.displayTitle)")
             .position(
                 x: gateRect.midX,
                 y: gateRect.maxY - 8 - 16
