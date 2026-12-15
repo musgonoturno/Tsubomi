@@ -49,12 +49,19 @@ struct LibraryView: View {
                     // and offers no way to centre it; a centred principal item
                     // is the standard way to get a centred, still-prominent
                     // wordmark.
-                    .navigationTitle("Tsubomi")
+                    .navigationTitle("Titanium Vita")
                     .navigationBarTitleDisplayMode(.inline)
                     .toolbar {
                         ToolbarItem(placement: .principal) {
-                            Text("Tsubomi")
-                                .font(.title2.weight(.bold))
+                            VStack(spacing: 1) {
+                                Text("TITANIUM VITA")
+                                    .font(.headline.weight(.bold))
+                                    .tracking(1.2)
+                                Text("PLAYSTATION VITA • iOS")
+                                    .font(.system(size: 9, weight: .medium, design: .rounded))
+                                    .tracking(1.5)
+                                    .foregroundStyle(.secondary)
+                            }
                         }
                     }
                     .toolbar { toolbarContent }
