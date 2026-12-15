@@ -40,7 +40,7 @@ struct OnboardingView: View {
     private static let pages: [Page] = [
         Page(
             symbol: "sparkles",
-            title: "Welcome to Tsubomi",
+            title: "Welcome to Titanium Vita",
             body: "",
             requirement: nil
         ),
@@ -49,7 +49,7 @@ struct OnboardingView: View {
             title: "Bring Your Own Games",
             body: """
                 Piracy is not supported. You must supply your own legally obtained game dumps \
-                and license files; Tsubomi does not include games, firmware, keys, or licenses.
+                and license files; Titanium Vita does not include games, firmware, keys, or licenses.
                 """,
             requirement: nil
         ),
