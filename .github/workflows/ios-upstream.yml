@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - ios-upstream-core
+      - titanium/dev
     paths:
       - "CMakeLists.txt"
       - "vcpkg.json"
