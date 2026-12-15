@@ -29,7 +29,7 @@ permissions:
 
 concurrency:
   group: ios-upstream-${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   unsigned-ipa:
